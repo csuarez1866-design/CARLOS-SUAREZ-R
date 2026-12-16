@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UI Kit y Design System para el Sistema de Gestión de Rescates">
+  <title>Sistema de Gestión de Rescates | UI Kit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <h1>SISTEMA DE GESTIÓN DE RESCATES</h1>
+    <p>Biblioteca de Componentes de Interfaz de Usuario (UI Kit) — CSS3 Puro</p>
+  </header>
+
+  <main class="container">
+
+    <!-- 1. PALETA DE COLORES -->
+    <section class="section-card" aria-labelledby="sec-colores">
+      <h2 id="sec-colores">1. Paleta de Colores Corporativa (:root)</h2>
+      <p class="section-subtitle">Variables CSS globales para garantizar consistencia visual y accesibilidad.</p>
+      <div class="palette-grid">
+        <div class="color-box">
+          <div class="color-preview" style="background-color: var(--color-primary);"></div>
+          <div class="color-meta"><strong>Primario</strong><code>#1D4ED8</code></div>
+        </div>
+        <div class="color-box">
+          <div class="color-preview" style="background-color: var(--color-secondary);"></div>
+          <div class="color-meta"><strong>Secundario</strong><code>#475569</code></div>
+        </div>
+        <div class="color-box">
+          <div class="color-preview" style="background-color: var(--color-success);"></div>
+          <div class="color-meta"><strong>Éxito</strong><code>#15803D</code></div>
+        </div>
+        <div class="color-box">
+          <div class="color-preview" style="background-color: var(--color-warning);"></div>
+          <div class="color-meta"><strong>Advertencia</strong><code>#B45309</code></div>
+        </div>
+        <div class="color-box">
+          <div class="color-preview" style="background-color: var(--color-danger);"></div>
+          <div class="color-meta"><strong>Error / Peligro</strong><code>#DC2626</code></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. BOTONES -->
+    <section class="section-card" aria-labelledby="sec-botones">
+      <h2 id="sec-botones">2. Botones de Acción (.btn)</h2>
+      <p class="section-subtitle">Componentes interactivos con estados <code>:hover</code> y <code>:focus-visible</code>.</p>
+      <div class="btn-group">
+        <button type="button" class="btn btn-primary">Registrar Rescate</button>
+        <button type="button" class="btn btn-secondary">Consultar Historial</button>
+        <button type="button" class="btn btn-danger">Reportar Emergencia</button>
+      </div>
+    </section>
+
+    <!-- 3. FORMULARIOS -->
+    <section class="section-card" aria-labelledby="sec-formularios">
+      <h2 id="sec-formularios">3. Campos de Formulario (.form-control)</h2>
+      <p class="section-subtitle">Inputs, listas desplegables y áreas de descripción con transición visual al recibir foco.</p>
+      <form class="form-grid" onsubmit="event.preventDefault();">
+        <div class="form-group">
+          <label class="form-label" for="input-animal">Identificador o Nombre del Animal</label>
+          <input type="text" id="input-animal" class="form-control" placeholder="Ej. Caso #301 - Canino">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="select-urgencia">Nivel de Urgencia del Rescate</label>
+          <select id="select-urgencia" class="form-control">
+            <option value="">Seleccione una prioridad...</option>
+            <option value="alta">Alta — Atención veterinaria inmediata</option>
+            <option value="media">Media — Valoración en 24 horas</option>
+            <option value="baja">Baja — Listo para adopción</option>
+          </select>
+        </div>
+        <div class="form-group form-group-full">
+          <label class="form-label" for="obs-rescate">Observaciones del Rescate</label>
+          <textarea id="obs-rescate" class="form-control" rows="2" placeholder="Describa el estado físico y ubicación exacta del animal..."></textarea>
+        </div>
+      </form>
+    </section>
+
+    <!-- 4. TARJETAS (CARDS) -->
+    <section class="section-card" aria-labelledby="sec-cards">
+      <h2 id="sec-cards">4. Tarjetas de Casos de Rescate (.card)</h2>
+      <p class="section-subtitle">Contenedores estilizados con sombras y bordes redondeados para información de animales.</p>
+      <div class="cards-grid">
+
+        <article class="card">
+          <div>
+            <div class="card-header">
+              <h3 class="card-title">Caso #RS-101</h3>
+              <span class="badge badge-high">Urgencia Alta</span>
+            </div>
+            <div class="card-body">
+              <p><strong>Animal:</strong> Canino adulto (Mestizo)</p>
+              <p><strong>Ubicación:</strong> Av. Reales Tamarindos</p>
+              <p><strong>Estado:</strong> Cirugía de emergencia</p>
+            </div>
+          </div>
+          <div class="card-footer">
+            <button type="button" class="btn btn-danger">Atender Caso</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-header">
+              <h3 class="card-title">Caso #RS-102</h3>
+              <span class="badge badge-medium">Urgencia Media</span>
+            </div>
+            <div class="card-body">
+              <p><strong>Animal:</strong> Felino joven (6 meses)</p>
+              <p><strong>Ubicación:</strong> Sector Parque Central</p>
+              <p><strong>Estado:</strong> En observación clínica</p>
+            </div>
+          </div>
+          <div class="card-footer">
+            <button type="button" class="btn btn-secondary">Ver Ficha</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-header">
+              <h3 class="card-title">Caso #RS-103</h3>
+              <span class="badge badge-low">Urgencia Baja</span>
+            </div>
+            <div class="card-body">
+              <p><strong>Animal:</strong> Canino cachorro (4 meses)</p>
+              <p><strong>Ubicación:</strong> Refugio Temporal Norte</p>
+              <p><strong>Estado:</strong> Vacunado y adoptable</p>
+            </div>
+          </div>
+          <div class="card-footer">
+            <button type="button" class="btn btn-primary">Gestionar Adopción</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 5. ALERTAS Y BADGES -->
+    <section class="section-card" aria-labelledby="sec-badges">
+      <h2 id="sec-badges">5. Alertas y Etiquetas de Estado (.badge y .alert)</h2>
+      <p class="section-subtitle">Indicadores visuales de prioridad, estado operativo y mensajes del sistema.</p>
+      
+      <div class="badge-list">
+        <span class="badge badge-high">Urgencia Alta</span>
+        <span class="badge badge-medium">Urgencia Media</span>
+        <span class="badge badge-low">Urgencia Baja</span>
+        <span class="badge badge-status">En Seguimiento</span>
+        <span class="badge badge-status">Adoptado</span>
+      </div>
+
+      <div class="alerts-stack">
+        <div class="alert alert-danger"><strong>Alerta Crítica:</strong> Se requiere unidad móvil inmediata para rescate en vía principal.</div>
+        <div class="alert alert-warning"><strong>Advertencia:</strong> Caso en espera de valoración veterinaria en las próximas 24 horas.</div>
+        <div class="alert alert-success"><strong>Operación Exitosa:</strong> Ficha clínica actualizada y animal listo para adopción.</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    Universidad Técnica de Manabí — Desarrollado por Carlos Alejandro Suarez Rodriguez
+  </footer>
+
+</body>
+</html>
